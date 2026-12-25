@@ -56,11 +56,11 @@ const topics: PageMeta[] = [
   { path: "/bag", title: "Your coffee bag", description: "See the coffees, gear and gift cards in your bag, change the amounts, and check how far you are from free delivery in Colombia. A demo without payment." },
   { path: "/origins", title: "Colombian coffee regions by altitude", description: "Climb from Antioquia to Huila and Nariño. See how altitude shapes the taste of Colombian coffee, and in which months each of the three regions harvests." },
   ...regions.map((r): PageMeta => ({ path: `/origins/${r.id}`, title: regionText[r.id][0], description: regionText[r.id][1] })),
-  { path: "/producers", title: "Colombian coffee farmers we buy from", description: "Meet six of the 41 families who grow our coffee in Huila, Nariño and Antioquia, and Valentina, who visits every one of their farms twice a year." },
+  { path: "/producers", title: "Colombian coffee farmers we buy from", description: "Meet nine of the 41 families who grow our coffee in Huila, Nariño and Antioquia, and Valentina, who visits every one of their farms twice a year." },
   ...producers.map((p): PageMeta => ({
     path: `/producers/${p.slug}`,
     title: p.region ? `${p.name}, ${p.farm}` : `${p.name}, head of sourcing`,
-    description: p.region ? `${p.name} grows coffee at ${p.farm} in ${p.place}. Read the story, see the farm facts and find the lots we roast in Medellín.` : `${p.title}. How ${p.name} visits 41 Colombian coffee farms twice a year, tastes every lot and agrees a price with the farmer.`,
+    description: p.region ? `${p.name} grows coffee at ${p.farm} in ${p.place}. Read the story, see the farm facts and find ${p.poured ? "out where to taste it" : "the lots we roast"} in Medellín.` : `${p.title}. How ${p.name} visits 41 Colombian coffee farms twice a year, tastes every lot and agrees a price with the farmer.`,
   })),
   { path: "/sourcing-report", title: "Coffee sourcing report 2026", description: "What we paid Colombian coffee farmers in 2026, by region and by bag, compared with the Fair Trade minimum price, and the promises we did not keep." },
   { path: "/wholesale", title: "Wholesale coffee for cafés in Colombia", description: "Wholesale Colombian coffee for cafés, restaurants and offices. Samples within a week, recipes for your machine, free barista training, weekly delivery." },

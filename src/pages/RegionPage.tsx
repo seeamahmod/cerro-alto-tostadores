@@ -76,7 +76,7 @@ export default function RegionPage() {
       </section>
       <section aria-labelledby="people-title" className="on-dark section-y bg-ink">
         <div className="wrap grid gap-x-24 gap-y-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)]">
-          <h2 id="people-title" className="title-lg">Two of the {r.farms} farms</h2>
+          <h2 id="people-title" className="title-lg">Three of the {r.farms} farms</h2>
           <ul className="flex flex-col gap-14">
             {people.map((p) => (
               <li key={p.slug} className="group relative grid items-center gap-6 sm:grid-cols-[180px_minmax(0,1fr)] sm:gap-8">

@@ -103,6 +103,21 @@
   @media (width >= 1024px) { --edge: 40px; }
 }
 
+/* A rail that stops at the container edge from 1024 up. Its 6px of padding keeps focus rings whole. */
+@utility rail-in {
+  --edge: 20px;
+  position: relative;
+  display: flex;
+  overflow: auto hidden;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+  margin-inline: calc(var(--edge) * -1);
+  padding-inline: var(--edge);
+  scroll-padding-inline: var(--edge);
+  @media (width >= 768px) { --edge: 32px; }
+  @media (width >= 1024px) { --edge: 6px; }
+}
+
 /* The design uses 128px above and below, scaled down for tablet and mobile. */
 @utility section-y {
   padding-block: 76px;

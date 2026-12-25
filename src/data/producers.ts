@@ -16,6 +16,8 @@ export type Producer = {
   title: string;
   story: string[];
   facts: { label: string; value: string }[];
+  /** Where the coffee is poured when it has no bag of its own on the shelf. */
+  poured?: { text: string; label: string; to: string };
   /** The short line under the name when there is no farm. */
   line?: string;
 };
@@ -166,6 +168,81 @@ export const producers: Producer[] = [
     ],
   },
   {
+    slug: "daniela-perdomo",
+    name: "Daniela Perdomo",
+    farm: "Finca Buenavista",
+    place: "Palestina, Huila",
+    region: "huila",
+    altitude: 1790,
+    image: "daniela",
+    alt: "Daniela Perdomo in a wide hat and apron beside pots of young plants at her farmhouse",
+    quote: "I raise every tree in a pot first. By planting day we know each other.",
+    since: "2021",
+    title: "She grows the trees before the coffee",
+    story: [
+      "Daniela came home from Neiva in 2018 with a diploma in accounting and a plan for the empty yard beside the kitchen. She filled it with seedlings. Four thousand young Caturra trees left that yard for the hill, and neighbours began to ask for some of theirs.",
+      "She treats the farm like a ledger. Every row has a number, a planting date and a column for what it cost. When we asked why one corner tasted of apricot, she found the row, the week and the bucket it had fermented in.",
+      "The harvest is still small, so it does not get a bag of its own yet. We buy all of it and brew it at the bar in Laureles in the weeks after New Year, until it runs out.",
+    ],
+    facts: [
+      { label: "Farm size", value: "2.5 hectares" },
+      { label: "Varieties", value: "Caturra" },
+      { label: "Process", value: "Washed" },
+      { label: "Pickers in season", value: "5" },
+    ],
+    poured: { text: "Daniela’s coffee has no bag yet. After New Year we brew it at the bar in Laureles, until it runs out.", label: "Visit the bar", to: "/visit" },
+  },
+  {
+    slug: "segundo-meneses",
+    name: "Segundo Meneses",
+    farm: "Finca El Motilón",
+    place: "Buesaco, Nariño",
+    region: "narino",
+    altitude: 2060,
+    image: "segundo",
+    alt: "Segundo Meneses in a brown felt hat inside his covered growing house",
+    quote: "The rain comes when it likes. So I built a roof and stopped arguing.",
+    since: "2022",
+    title: "A roof over everything that matters",
+    story: [
+      "Segundo lost a third of his 2016 harvest to a wet week in June. The next year he put up a long tunnel of clear plastic, dried his coffee at one end and raised seedlings at the other. It was meant to last two seasons. It is still there, with patches.",
+      "He was a carpenter before he was a farmer, and it shows. The trays slide out like drawers, and each one carries the date in pencil. He turns the parchment with a wooden rake he will not lend to anyone.",
+      "Rosa Elvira, who farms higher up in the same municipality, sent him to us with a sample in a jam jar. We cup his new lots on Saturdays, next to hers, and people rarely agree on which they like better.",
+    ],
+    facts: [
+      { label: "Farm size", value: "2 hectares" },
+      { label: "Varieties", value: "Castillo, Colombia" },
+      { label: "Process", value: "Washed" },
+      { label: "Pickers in season", value: "5" },
+    ],
+    poured: { text: "Segundo’s lots go on the table at the Saturday cupping. Come and taste them before they have a name.", label: "Book a cupping seat", to: "/visit" },
+  },
+  {
+    slug: "libardo-velez",
+    name: "Libardo Vélez",
+    farm: "Finca La Arboleda",
+    place: "Betania, Antioquia",
+    region: "antioquia",
+    altitude: 1690,
+    image: "libardo",
+    alt: "Libardo Vélez in a pale hat and green overalls in front of his rows, with hills behind",
+    quote: "I walk the rows at five. The trees tell you things before the radio does.",
+    since: "2020",
+    title: "Up before the radio",
+    story: [
+      "Libardo started picking on other people’s farms at fourteen and bought his own first hectare at thirty nine. He still picks faster than anyone he hires, and he pays them by the day so that nobody has a reason to hurry past a green cherry.",
+      "Between the coffee he keeps plantain for shade and a square of vegetables that feeds everyone at lunch. In November that is seventeen people at one table, and the cook has the last word on when work begins again.",
+      "His Castillo is steady from the first sack to the last. Cafés like that more than surprises, so we roast it for the ones that brew big pots of filter coffee all morning.",
+    ],
+    facts: [
+      { label: "Farm size", value: "8 hectares" },
+      { label: "Varieties", value: "Castillo" },
+      { label: "Process", value: "Washed" },
+      { label: "Pickers in season", value: "16" },
+    ],
+    poured: { text: "Libardo’s coffee goes to cafés that brew filter by the pot. Ask for it when you order samples.", label: "Coffee for cafés", to: "/wholesale" },
+  },
+  {
     slug: "valentina-munoz",
     name: "Valentina Muñoz",
     farm: "Head of sourcing",
@@ -192,5 +269,6 @@ export const producers: Producer[] = [
 
 export const producer = (slug: string) => producers.find((p) => p.slug === slug);
 export const farmers = producers.filter((p) => p.region);
-/** The four cards on the home page, in the order of the design. */
-export const homeProducers = ["marleny-ortiz", "julian-restrepo", "ernesto-guerrero", "valentina-munoz"].map((s) => producer(s)!);
+const design = ["marleny-ortiz", "julian-restrepo", "ernesto-guerrero", "valentina-munoz"];
+/** The cards on the home page: the four of the design first, then everybody else. */
+export const homeProducers = [...design.map((s) => producer(s)!), ...producers.filter((p) => !design.includes(p.slug))];

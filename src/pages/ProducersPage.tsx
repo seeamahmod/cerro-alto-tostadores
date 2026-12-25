@@ -14,9 +14,9 @@ export default function ProducersPage() {
   return (
     <>
       <PageHead label="Producers" title="41 farms, and we know the dogs by name">
-        <p>We buy from families, not from a price list. Here are six of them. The other 35 are just as stubborn about picking ripe.</p>
+        <p>We buy from families, not from a price list. Here are nine of them. The other 32 are just as stubborn about picking ripe.</p>
       </PageHead>
-      <section aria-label="Six farmers" className="on-dark bg-ink pb-20 lg:pb-36">
+      <section aria-label="Nine farmers" className="on-dark bg-ink pb-20 lg:pb-36">
         <ul className="wrap grid gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-3 lg:gap-y-10">
           {farmers.map((p, i) => (
             <li key={p.slug} className={`group relative flex flex-col gap-5 ${slope[i % 3]}`}>

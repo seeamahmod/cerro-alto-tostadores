@@ -60,6 +60,9 @@ const jobs = {
   rosa: [warm(crop("rosa.jpg", 0.2, 0.02, 0.6, 0.98), [1, 0.93, 0.82], 0.78), 1000],
   wilmer: [warm(crop("wilmer.jpg", 0.15, 0.1, 0.55, 0.9), [1.02, 0.93, 0.78], 0.8), 1000],
   hernan: [warm(crop("hernan.jpg", 0.25, 0.22, 0.45, 0.78), [0.98, 0.84, 0.72], 0.75), 1000],
+  daniela: [warm(photo("daniela.jpg"), [0.98, 0.95, 0.88], 0.95), 1000],
+  segundo: [warm(crop("segundo.jpg", 0, 0.03, 1, 0.94), [1.04, 0.95, 0.8], 0.95), 1000],
+  libardo: [warm(crop("libardo.jpg", 0.24, 0, 0.6, 1), [1, 0.9, 0.74], 0.75), 1000],
   moka: [warm(photo("moka.jpg"), [0.96, 0.9, 0.8]), 1200],
   kettle: [warm(photo("kettle.jpg"), [0.98, 0.88, 0.76], 1), 1200],
   grinder: [warm(crop("grinder.jpg", 0.16, 0, 0.6, 0.98), [0.98, 0.9, 0.78]), 1000],
@@ -74,6 +77,7 @@ const jobs = {
   burlap: [photo("burlap.jpg"), 1800],
   cloud: [warm(photo("cloud.jpg"), [1, 0.86, 0.72], 0.62), 2560],
   "two-cups": [photo("twocups.jpg"), 1400],
+  "morning-cup": [crop("goldcup.jpg", 0.38, 0, 0.56, 1), 860],
   envelope: [photo("envelope.jpg"), 1320],
 };
 

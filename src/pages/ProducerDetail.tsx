@@ -72,8 +72,8 @@ export default function ProducerDetail() {
       ) : (
         <section className="on-cream py-16 lg:py-24">
           <div className="wrap flex flex-col justify-between gap-8 lg:flex-row lg:items-center">
-            <h2 className="title-md max-w-170">Taste five new lots with the people who chose them, any Saturday at ten.</h2>
-            <ButtonLink to="/visit" arrow className="self-start">Book a cupping seat</ButtonLink>
+            <h2 className="title-md max-w-170">{p.poured?.text ?? "Taste five new lots with the people who chose them, any Saturday at ten."}</h2>
+            <ButtonLink to={p.poured?.to ?? "/visit"} arrow className="shrink-0 self-start">{p.poured?.label ?? "Book a cupping seat"}</ButtonLink>
           </div>
         </section>
       )}

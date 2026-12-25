@@ -26,7 +26,7 @@ export type Coffee = {
   cup: { sweetness: number; acidity: number; body: number };
   recipe: { method: string; dose: string; water: string; temperature: string; time: string; tip: string };
   /** Photo in the home page list. Every other place shows the bag. */
-  photo?: { name: ImageName; alt: string };
+  photo: { name: ImageName; alt: string };
   decaf?: boolean;
 };
 
@@ -105,6 +105,7 @@ export const coffees: Coffee[] = [
     story: "The cherries of this variety ripen to a pale salmon colour, which makes picking slower because ripe and unripe look alike. Marleny gives the job to two people she trusts and nobody rushes them.",
     cup: { sweetness: 4, acidity: 5, body: 2 },
     recipe: { method: "V60", dose: "15 g", water: "250 g", temperature: "93 °C", time: "2:30", tip: "Use soft water if you can. Hard water flattens the jasmine." },
+    photo: { name: "server", alt: "Glass server of light coffee on a bamboo tray" },
   },
   {
     slug: "las-nubes",
@@ -123,6 +124,7 @@ export const coffees: Coffee[] = [
     story: "The road ends at Rosa Elvira's gate and the last trees stand at 2,280 m. Everything happens later there. In July, when the rest of our farms have finished, she is still picking.",
     cup: { sweetness: 3, acidity: 5, body: 2 },
     recipe: { method: "V60", dose: "16 g", water: "270 g", temperature: "95 °C", time: "3:00", tip: "Dense, high grown beans like hot water. Go straight off the boil." },
+    photo: { name: "two-cups", alt: "Two cups of black coffee on a worn wooden table in the sun" },
   },
   {
     slug: "el-roble",
@@ -141,6 +143,7 @@ export const coffees: Coffee[] = [
     story: "Hernán's trees grow under oaks his grandfather refused to cut. The shade keeps yields modest and the picking pleasant. He says the second reason matters more.",
     cup: { sweetness: 4, acidity: 2, body: 4 },
     recipe: { method: "French press", dose: "30 g", water: "500 g", temperature: "94 °C", time: "5:00", tip: "Skim the foam before you press, and pour everything out at once." },
+    photo: { name: "morning-cup", alt: "Yellow cup of black coffee on a round table in morning light" },
   },
   {
     slug: "la-palma",
@@ -159,6 +162,7 @@ export const coffees: Coffee[] = [
     story: "Tabi is a tall tree with large beans, bred in Colombia to keep the flavour of older varieties and resist leaf rust. Wilmer planted it against advice in 2017. The advice has stopped.",
     cup: { sweetness: 5, acidity: 3, body: 4 },
     recipe: { method: "Moka pot", dose: "16 g", water: "160 g", temperature: "Start with hot water", time: "4:00", tip: "Take it off the heat as soon as it starts to sputter." },
+    photo: { name: "beans-box", alt: "Hand picking through roasted beans in a wooden box" },
   },
   {
     slug: "vereda-norte",
@@ -177,6 +181,7 @@ export const coffees: Coffee[] = [
     story: "It comes from the trees Julián's father planted on the lower slope. We take the roast further than usual and stop before it tastes of smoke, which leaves us about fifteen seconds to pay attention.",
     cup: { sweetness: 3, acidity: 1, body: 5 },
     recipe: { method: "Moka pot", dose: "18 g", water: "170 g", temperature: "Start with hot water", time: "4:00", tip: "Low heat. If it roars, it is already too late." },
+    photo: { name: "moka", alt: "Black moka pot beside a terracotta cup" },
   },
   {
     slug: "noche-clara",
@@ -195,6 +200,7 @@ export const coffees: Coffee[] = [
     story: "The green beans are steamed, then rinsed with water and ethyl acetate made from sugarcane, which carries the caffeine away. The method takes out at least 97 percent of it. The sweetness stays.",
     cup: { sweetness: 4, acidity: 2, body: 3 },
     recipe: { method: "French press", dose: "30 g", water: "480 g", temperature: "93 °C", time: "4:30", tip: "Decaf grinds faster and finer. Go one step coarser than usual." },
+    photo: { name: "darkcup", alt: "Dark cup of coffee on a linen cloth, with steam rising" },
     decaf: true,
   },
 ];

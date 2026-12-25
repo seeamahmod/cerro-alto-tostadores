@@ -62,7 +62,7 @@ export const regions: Region[] = [
     ground: [
       { title: "Warm days, cold nights", text: "Near the equator the sun is strong even at 2,000 m. At night the temperature falls quickly, the cherry slows down, and sugar has more time to build." },
       { title: "Soil from a volcano", text: "Galeras, the volcano above Pasto, has left layers of ash on this land. The soil drains well and holds plenty of organic matter." },
-      { title: "What we buy here", text: "One washed lot and one natural. They are the lightest roasts on our shelf, because a dark roast would hide the reason to go up there." },
+      { title: "What we buy here", text: "For the shelf, one washed lot and one natural. They are the lightest roasts on our shelf, because a dark roast would hide the reason to go up there." },
     ],
     season: "There is one long harvest at our Nariño farms, from April to July. The highest trees finish last, so the July bags are often the most floral.",
     harvest: months("main", 3, 6),

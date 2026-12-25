@@ -71,6 +71,18 @@
     "width": 1000,
     "height": 1306
   },
+  "daniela": {
+    "width": 1000,
+    "height": 1210
+  },
+  "segundo": {
+    "width": 1000,
+    "height": 1248
+  },
+  "libardo": {
+    "width": 1000,
+    "height": 1255
+  },
   "moka": {
     "width": 1200,
     "height": 1200
@@ -126,6 +138,10 @@
   "two-cups": {
     "width": 1400,
     "height": 2100
+  },
+  "morning-cup": {
+    "width": 860,
+    "height": 861
   },
   "envelope": {
     "width": 1320,
