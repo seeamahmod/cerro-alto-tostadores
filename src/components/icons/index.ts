@@ -1,0 +1,13 @@
+export { ArrowLeft } from "./ArrowLeft";
+export { ArrowRight } from "./ArrowRight";
+export { BagShopping } from "./BagShopping";
+export { Check } from "./Check";
+export { ChevronDown } from "./ChevronDown";
+export { CircleInfo } from "./CircleInfo";
+export { Clock } from "./Clock";
+export { Menu } from "./Menu";
+export { Minus } from "./Minus";
+export { Pin } from "./Pin";
+export { Plus } from "./Plus";
+export { Trash } from "./Trash";
+export { Xmark } from "./Xmark";
