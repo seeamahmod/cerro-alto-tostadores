@@ -15,7 +15,7 @@ export const Reviews = () => (
       </div>
       <ul data-stagger className="grid gap-x-6 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
         {reviews.map((r) => (
-          <li key={r.name}>
+          <li key={r.name} className="md:max-lg:last:col-span-2">
             <figure className="flex h-full flex-col gap-6 border-t border-cream/20 pt-8">
               <span aria-hidden="true" className="h-9.5 font-display text-[64px] leading-[0.6] font-light text-clay">“</span>
               <blockquote className="font-display text-[22px] leading-[1.4] font-light lg:text-[24px]">{r.text}</blockquote>
