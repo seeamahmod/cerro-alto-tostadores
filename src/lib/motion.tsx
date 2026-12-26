@@ -58,7 +58,7 @@ function setupPhotos(root: HTMLElement) {
   all(root, "[data-parallax-img]").forEach((frame) => {
     const img = frame.querySelector("img");
     if (!img) return;
-    const drift = () => Math.round((1 - Number(frame.dataset.parallaxImg)) * frame.offsetHeight * 0.16);
+    const drift = () => Math.round((1 - Number(frame.dataset.parallaxImg)) * frame.offsetHeight * 0.08);
     const fit = () => gsap.set(img, { top: -drift(), height: frame.offsetHeight + drift() * 2 });
     fit();
     gsap.fromTo(img, { y: () => -drift() }, { y: () => drift(), ease: "none", scrollTrigger: { ...passing(frame), invalidateOnRefresh: true, onRefreshInit: fit } });
@@ -66,7 +66,7 @@ function setupPhotos(root: HTMLElement) {
 
   all(root, "[data-scale]").forEach((frame) => {
     const img = frame.querySelector("img");
-    if (img) gsap.fromTo(img, { scale: 1.1 }, { scale: 1, ease: "none", scrollTrigger: { trigger: frame, start: "top bottom", end: "center center", scrub: true } });
+    if (img) gsap.fromTo(img, { scale: 1.1, transformOrigin: "50% 0%" }, { scale: 1, ease: "none", scrollTrigger: { trigger: frame, start: "top bottom", end: "center center", scrub: true } });
   });
 
   all(root, "[data-parallax]").forEach((el) => {
